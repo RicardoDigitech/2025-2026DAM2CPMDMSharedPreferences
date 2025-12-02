@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">2025-2026 DAM 2C PMDM Shared Preferences</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_edad">Edad</string>
+    <string name="boton_guardar">GUARDAR</string>
+    <string name="boton_borrar">BORRAR</string>
+</resources>
